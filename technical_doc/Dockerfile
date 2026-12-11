@@ -2,9 +2,10 @@
 ## $ docker run --name tech-feed-docs -d --network br0 --ip 192.168.5.7 -p 9080:9080 qqs-tech-feed-docs:latest
 ## $ curl http://localhost:9080/health
 
-# docker image build -t qqs-tech-feed-docs -f Dockerfile .
-# docker tag qqs-tech-feed-docs:latest ramalin/tech-feed-docs:v25.10.1
-# docker push ramalin/tech-feed-docs:v25.10.1
+# From the repository root:
+# docker image build -t qqs-tech-feed-docs -f technical_doc\Dockerfile technical_doc
+# docker tag qqs-tech-feed-docs:latest ramalin/tech-feed-docs:v1.3.5
+# docker push ramalin/tech-feed-docs:v1.3.5
 
 
 #################################

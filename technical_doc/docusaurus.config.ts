@@ -89,7 +89,7 @@ const config: Config = {
         {
           type: 'html',
           position: 'left',
-          value: `<span class="version-icon" title="Current Version 25.9">🚀 v25.9</span>`,
+          value: `<span class="version-icon" title="Current Version 26.22">🚀 v26.22</span>`,
         },
         {
           href: 'https://www.facebook.com/DMexsolutions/',
