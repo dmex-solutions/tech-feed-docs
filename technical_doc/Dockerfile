@@ -4,8 +4,8 @@
 
 # From the repository root:
 # docker image build -t qqs-tech-feed-docs -f technical_doc\Dockerfile technical_doc
-# docker tag qqs-tech-feed-docs:latest ramalin/tech-feed-docs:v1.3.5
-# docker push ramalin/tech-feed-docs:v1.3.5
+# docker tag qqs-tech-feed-docs:latest ramalin/tech-feed-docs:v1.3.6
+# docker push ramalin/tech-feed-docs:v1.3.6
 
 
 #################################
